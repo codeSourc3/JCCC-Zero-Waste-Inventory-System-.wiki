@@ -10,6 +10,7 @@
 * Task Description
 * Created On
 * Assigned To
+* Task Status: (Completed, Uncompleted, Other) 
 * Sub-tasks
 
 ## Bin
